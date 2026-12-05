@@ -1,0 +1,20 @@
+{
+  "name": "icu4py",
+  "package": "icu4py",
+  "version": "1.0.0",
+  "title": "مكتبة icu4py — مكتبة icu4py للغة APL للغة APL",
+  "description": "مكتبة icu4py للغة APL. كلمات عربية للغة APL تلف حزمة icu4py.",
+  "entry": "icu4py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "icu4py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "icu4py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-icu4py"
+}
